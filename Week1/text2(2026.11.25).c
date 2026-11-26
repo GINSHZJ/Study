@@ -6,7 +6,7 @@ size_t strlen1(const void *p)
     const char *a = start;
     while (*a != '\0')
         a++;
-    return (size_t)(a - start);
+    return （size_t） (a - start);
 }
 
 int main()
@@ -66,5 +66,6 @@ int main()
     * p3 = 40;
     printf("p3 = %d\n", *p3);
     printf("d = %d\n", d);
+    //此时输出结果能得出d的值发生了变化
     return 0;
 }
