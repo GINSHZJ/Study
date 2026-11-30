@@ -6,7 +6,7 @@ size_t strlen1(const void *p)
     const char *a = start;
     while (*a != '\0')
         a++;
-    return （size_t） (a - start);
+    return (size_t)(a - start);
 }
 
 int main()

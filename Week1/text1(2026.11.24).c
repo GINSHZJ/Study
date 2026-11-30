@@ -1,5 +1,6 @@
 #include <stdio.h>
-int main(){
+int main()
+{
     //指针变量
     int a = 10;
     //&a;//& 取地址操作符，取出的是a的地址  
